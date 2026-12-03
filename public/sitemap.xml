@@ -3,13 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>http://localhost:1313/posts/exam-portfolio/</loc>
+    <loc>http://localhost:1313/backend-post/exam-portfolio/</loc>
     <lastmod>2026-10-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-1/</loc>
+    <loc>http://localhost:1313/backend-post/week-1/</loc>
     <lastmod>2026-08-17T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -20,73 +20,85 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-2/</loc>
+    <loc>http://localhost:1313/backend-post/week-2/</loc>
     <lastmod>2026-08-24T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-3/</loc>
+    <loc>http://localhost:1313/backend-post/week-3/</loc>
     <lastmod>2026-08-31T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-4/</loc>
+    <loc>http://localhost:1313/backend-post/week-4/</loc>
     <lastmod>2026-09-07T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-5/</loc>
+    <loc>http://localhost:1313/backend-post/week-5/</loc>
     <lastmod>2026-09-21T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-5-sp1/</loc>
+    <loc>http://localhost:1313/backend-post/week-5-sp1/</loc>
     <lastmod>2026-09-14T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-6/</loc>
+    <loc>http://localhost:1313/backend-post/week-6/</loc>
     <lastmod>2026-09-28T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/frontend/</loc>
-    <lastmod>2026-11-13T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/frontend-post/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/frontend-post/-week-3/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/frontend-post/-week-2/</loc>
+    <lastmod>2026-11-23T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/frontend-post/-week-1/</loc>
     <lastmod>2026-11-13T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/frontend/--week-1/</loc>
-    <lastmod>2026-11-13T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>http://localhost:1313/backend-post/</loc>
     <lastmod>2026-10-27T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-8/</loc>
+    <loc>http://localhost:1313/backend-post/week-8/</loc>
     <lastmod>2026-10-23T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/week-7/</loc>
+    <loc>http://localhost:1313/backend-post/week-7/</loc>
     <lastmod>2026-10-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Backend on Amaan&#39;s portfolio website 2026</title>
+    <link>http://localhost:1313/backend-post/</link>
+    <description>Recent content in Backend on Amaan&#39;s portfolio website 2026</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 Amaan Mahomed</copyright>
+    <lastBuildDate>Tue, 27 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/backend-post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Exam Portfolio</title>
+      <link>http://localhost:1313/backend-post/exam-portfolio/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/exam-portfolio/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 1 - JPA Basics</title>
+      <link>http://localhost:1313/backend-post/week-1/</link>
+      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-1/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 2 - JPA Relations</title>
+      <link>http://localhost:1313/backend-post/week-2/</link>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-2/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 3 - Data Integration</title>
+      <link>http://localhost:1313/backend-post/week-3/</link>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-3/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 4 - Concurrency</title>
+      <link>http://localhost:1313/backend-post/week-4/</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-4/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 5 REST API</title>
+      <link>http://localhost:1313/backend-post/week-5/</link>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-5/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 5 - SP-1 Movie Repository</title>
+      <link>http://localhost:1313/backend-post/week-5-sp1/</link>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-5-sp1/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 6 REST Testing</title>
+      <link>http://localhost:1313/backend-post/week-6/</link>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-6/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 8 - Deployment</title>
+      <link>http://localhost:1313/backend-post/week-8/</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-8/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Week 7 - Security</title>
+      <link>http://localhost:1313/backend-post/week-7/</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/backend-post/week-7/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

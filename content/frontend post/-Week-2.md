@@ -1,5 +1,5 @@
 ---
-title: "Frontend Week 2 - React II"
+title: "Week 2 - React II"
 date: 2026-11-23
 draft: false
 ---
